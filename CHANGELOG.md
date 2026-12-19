@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added customer record access, role delegation, transfer amount and available balance checks, and quoted currency conversion controls.
+
 - Added the Merchants module for business verification, capability approval and merchant API key management.
 
 - Added a worked payment timeout, staff-assisted account recovery control and independent agent practice brief.

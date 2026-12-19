@@ -1,6 +1,6 @@
 # Draft review and release work
 
-The playbook has nine draft controls across seven modules, including [Merchants](controls/merchants/README.md). The [banking and payments profile](profiles/banking-payments.md) maps financial features to their first review questions.
+The playbook has thirteen draft controls across eight modules, including [Merchants](controls/merchants/README.md). The [banking and payments profile](profiles/banking-payments.md) maps financial features to their first review questions.
 
 | Draft issue | Decision for this edition | Evidence needed to close it |
 | --- | --- | --- |
@@ -14,14 +14,16 @@ The playbook has nine draft controls across seven modules, including [Merchants]
 | Module | Remaining work |
 | --- | --- |
 | Authentication | Login, MFA policy, session lifecycle beyond payout-account recovery, device and credential changes, service identities |
-| Authorization | Read access, role administration, tenant isolation across resources, transaction approval and privileged paths |
+| Authorization | Broader transaction approval, emergency access and access recertification |
 | KYC and onboarding | Duplicate identity decisions, manual review workflow, full tier and limits matrix |
 | Wallets and ledgers | Holds and releases, pending balances, fee and rounding rules, reconciliation and audit history |
-| Transfers and payments | Input validation, limits, fee disclosure, recipient confirmation and full transaction lifecycle |
+| Transfers and payments | Fee disclosure across payment types, recipient confirmation and full transaction lifecycle |
 | Webhooks and integrations | Provider-specific contract reviews, freshness windows, retry exhaustion and reconciliation ownership |
 
 Next, peer-review the transfer and ledger controls together. Use the [payment timeout walkthrough](guides/payment-timeout.md) to check authorization, the hold, provider evidence, escalation and settlement with a founder and payments operator. Record unclear requirements as edits and retain test evidence separately from customer data.
 
 Merchant coverage starts with business verification and secret API keys. Follow-up topics include staff invitations and offboarding, settlement-account ownership changes, and disputes and refunds.
+
+Quoted currency conversion now has a first control. Variable-rate execution, treasury exposure and reconciliation operations need further coverage.
 
 Later phases cover additional products, regional guidance with qualified reviewers, and optional integrations after compatibility testing.

@@ -2,11 +2,11 @@
 
 A customer who taps Send again after a lost connection should be able to learn what happened without paying twice.
 
-**Use this module** for money movement with repeatable requests or workers.
+**Use this module** for internal transfers, external payouts and payment retries.
 
 Idempotency means that retrying one instruction produces one financial outcome. Reconciliation means comparing independent records to establish what actually settled.
 
-Start with [TRF-001 · Prevent duplicate transfer execution](TRF-001.md).
+For the first instruction, check [TRF-002 · Validate the amount, currency and available funds](TRF-002.md). For a repeated instruction, check [TRF-001 · Prevent duplicate transfer execution](TRF-001.md).
 
 Walk through [a payment with a missing provider reply](../../guides/payment-timeout.md) from the customer inquiry to the final balance.
 

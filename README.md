@@ -17,6 +17,10 @@ This playbook helps people who build financial products agree on how money shoul
 | Change a payout destination | [How do we confirm who is making the change?](controls/authentication/README.md) |
 | Recover access after losing a phone | [Can support restore access without redirecting payouts?](controls/authentication/ATH-002.md) |
 | Onboard a business or connect its software | [Who can approve the merchant, and what can its API key do?](controls/merchants/README.md) |
+| Look up a customer or download a statement | [Can one customer see another’s private details?](controls/authorization/AZ-002.md) |
+| Invite staff or change a role | [Can someone give themselves more privileges?](controls/authorization/AZ-003.md) |
+| Enter a transfer amount | [What happens with a negative amount or a payment larger than the available balance after fees?](controls/transfers-payments/TRF-002.md) |
+| Send money in another currency | [Can the payout exceed the conversion the customer approved?](controls/currency-conversion/FX-001.md) |
 | Spend from a shared account | [Who has permission to move this money?](controls/authorization/README.md) |
 | Start payouts after an identity check | [What counts as a verified customer?](controls/kyc-onboarding/README.md) |
 | Send money between wallets | [Can one wallet lose money without the other receiving it?](controls/wallets-ledgers/README.md) |
@@ -33,6 +37,6 @@ This playbook helps people who build financial products agree on how money shoul
 
 ## Where the draft stands
 
-Nine starting controls are ready to try. Each awaits peer review. The [draft review and roadmap](ROADMAP.md) tracks remaining coverage, including cards, lending and Web3, and the decisions needed before publication. Fraud operations, jurisdiction-specific legal obligations and independent assessments need their own owners alongside this work.
+Thirteen draft controls are ready to try. Each awaits peer review. The [draft review and roadmap](ROADMAP.md) tracks remaining coverage, including cards, lending and Web3, and the decisions needed before publication. Fraud operations, jurisdiction-specific legal obligations and independent assessments need their own owners alongside this work.
 
 To improve a control, start with the [contribution guide](CONTRIBUTING.md).
