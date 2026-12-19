@@ -1,0 +1,11 @@
+{
+  "ATH-001": "controls/authentication/ATH-001.md",
+  "ATH-002": "controls/authentication/ATH-002.md",
+  "AZ-001": "controls/authorization/AZ-001.md",
+  "KYC-001": "controls/kyc-onboarding/KYC-001.md",
+  "LED-001": "controls/wallets-ledgers/LED-001.md",
+  "MER-001": "controls/merchants/MER-001.md",
+  "MER-002": "controls/merchants/MER-002.md",
+  "TRF-001": "controls/transfers-payments/TRF-001.md",
+  "WH-001": "controls/webhooks-integrations/WH-001.md"
+}
