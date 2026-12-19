@@ -24,6 +24,8 @@ Trace one journey from the person giving the instruction to the record that prov
 | A payout reserves wallet funds | [LED-002](../controls/wallets-ledgers/LED-002.md) | Posted and available balances for each final outcome |
 | A provider issues settlement reports | [LED-003](../controls/wallets-ledgers/LED-003.md) | Two-way matching and owned exceptions |
 | Provider events retry or go missing | [WH-002](../controls/webhooks-integrations/WH-002.md) | Durable receipt, redrive and recovery evidence |
+| Merchant returns all or part of a purchase | [RFD-001](../controls/refunds-disputes/RFD-001.md) | Remaining refundable principal including pending refunds |
+| Bank or provider opens a dispute | [DSP-001](../controls/refunds-disputes/DSP-001.md) | Case deadline, linked refunds and matched provider movements |
 | External deposits fund a wallet | [DEP-001](../controls/deposits-withdrawals/DEP-001.md) | Final, uniquely matched settlement and one posting |
 
 For a worked example across payment, wallet and support teams, follow [Ada’s payment after a timeout](../guides/payment-timeout.md).

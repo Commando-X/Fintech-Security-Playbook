@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added controls for partial refunds, competing refund requests and chargebacks on previously refunded payments.
+
 - Added eight controls covering sessions, workload credentials, KYC review, recipient approval, wallet holds, settlement reconciliation, webhook recovery and deposit credits.
 - Added the offline settlement exercise, a release checklist, the MIT license and private vulnerability reporting.
 
