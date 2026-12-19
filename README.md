@@ -1,5 +1,13 @@
 # Fintech Security Playbook
 
+[![Playbook · Payment security](https://img.shields.io/badge/Playbook-Payment_security-13795B?style=plastic)](profiles/banking-payments.md)
+[![OWASP · Cheat sheets](https://img.shields.io/badge/OWASP-Cheat_sheets-245C9E?style=plastic)](https://cheatsheetseries.owasp.org/)
+[![PCI DSS · Reference](https://img.shields.io/badge/PCI_DSS-Reference-69469B?style=plastic)](https://www.pcisecuritystandards.org/standards/pci-dss/)
+
+[![Codex · Instructions](https://img.shields.io/badge/Codex-Instructions-21675B?style=plastic)](AGENTS.md)
+[![Claude · Instructions](https://img.shields.io/badge/Claude-Instructions-975036?style=plastic)](CLAUDE.md)
+[![Cursor · Review prompt](https://img.shields.io/badge/Cursor-Review_prompt-425780?style=plastic)](guides/for-ai-agents.md)
+
 **If a customer taps Send twice, how many times do they pay?** Follow [Ada’s ₦2,500 payment](guides/payment-timeout.md) from a lost reply to the final balance.
 
 Use this playbook to decide how a financial feature should behave and what evidence you need before launch. Everything is readable here without installation.
