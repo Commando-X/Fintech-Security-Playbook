@@ -29,6 +29,9 @@ To try it first with fictional data, follow the [agent practice guide](guides/fo
 | When your product lets someone… | Ask your team… |
 | --- | --- |
 | Deploy or connect payment services | [Who can call, replace or reach the service that moves money?](controls/infrastructure/README.md) |
+| Move money across accounts or channels | [Could someone use our platform to move illicit funds because our transfer rules are missing or unenforced?](controls/financial-crime/FCR-001.md) |
+| Verify an applicant’s identity | [Could someone use onboarding to look up another person’s identity record?](controls/kyc-onboarding/KYC-003.md) |
+| Search for a recipient or confirm a transfer | [Do we reveal more personal information than the sender needs?](controls/authorization/AZ-004.md) |
 | Fund a wallet from a bank deposit | [What proves this money belongs in this wallet?](controls/deposits-withdrawals/DEP-001.md) |
 | Return a customer’s payment | [What if the shop refunds a purchase and the bank also disputes it?](controls/refunds-disputes/README.md) |
 | Close the books | [What if the bank and wallet disagree?](controls/wallets-ledgers/LED-003.md) |
@@ -40,7 +43,7 @@ To try it first with fictional data, follow the [agent practice guide](guides/fo
 | Enter a transfer amount | [Do we reject negative transfers and check the balance after fees?](controls/transfers-payments/TRF-002.md) |
 | Send money in another currency | [Can the payout exceed the conversion the customer approved?](controls/currency-conversion/FX-001.md) |
 | Spend from a shared account | [Who has permission to move this money?](controls/authorization/README.md) |
-| Start payouts after an identity check | [What counts as a verified customer?](controls/kyc-onboarding/README.md) |
+| Start payouts after an identity check | [Can an unverified applicant open an account or send money?](controls/kyc-onboarding/KYC-004.md) |
 | Send money between wallets | [Can one wallet lose money without the other receiving it?](controls/wallets-ledgers/README.md) |
 | Retry a payment | [Can one instruction settle twice?](controls/transfers-payments/README.md) |
 | Receive a payment update | [Does this confirmation belong to this payment?](controls/webhooks-integrations/README.md) |
@@ -55,6 +58,6 @@ To try it first with fictional data, follow the [agent practice guide](guides/fo
 
 ## Where the draft stands
 
-The banking and payments playbook has 31 draft controls. Try the [offline settlement exercise](guides/payment-timeout.md) or use the [release checklist](ROADMAP.md) to see what still needs independent review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
+The banking and payments playbook has 35 draft controls. Try the [offline settlement exercise](guides/payment-timeout.md) or use the [release checklist](ROADMAP.md) to see what still needs independent review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
 
 To improve a control, start with the [contribution guide](CONTRIBUTING.md). The playbook uses the [MIT license](LICENSE).
