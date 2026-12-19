@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added country-neutral checks for minimum response fields, authorized identity lookups, account activation, shared transfer limits and suspicious-activity review.
+
 - Added a digital-asset wallet profile and controls for deposit finality and withdrawal retries.
 
 - Added shared infrastructure controls for API gateways and microservices, container releases, platform privileges and network boundaries.

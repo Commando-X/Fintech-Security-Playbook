@@ -1,6 +1,6 @@
 # Banking and payments roadmap
 
-Start with the [banking and payments profile](profiles/banking-payments.md). It maps each feature to a control and a piece of evidence to request. This edition contains 31 draft controls across twelve modules. Merchants, currency conversion, incoming deposits and [refunds and disputes](controls/refunds-disputes/README.md) extend the six core modules.
+Start with the [banking and payments profile](profiles/banking-payments.md). It maps each feature to a control and a piece of evidence to request. This edition contains 35 draft controls across thirteen modules. Merchants, currency conversion, incoming deposits and [refunds and disputes](controls/refunds-disputes/README.md) extend the six core modules.
 
 Use the [infrastructure module](controls/infrastructure/README.md) alongside any product profile to review service identity propagation, containers, deployment privileges and allowed network paths.
 
@@ -26,6 +26,8 @@ Use the [infrastructure module](controls/infrastructure/README.md) alongside any
 | Confirm founder usability | Open. Give a founder the timeout story. Ask what Ada can spend, who can release the hold and what evidence would change the decision. Record confusing wording. |
 | Confirm two independent coding-agent reviews | Use the [practice assignment](examples/product-brief.md). Give reviewers the same inputs and compare observed results, citations and limitations. The [recorded run](examples/agent-review-results.md) covers Codex. The second completed report is outstanding. |
 | Release ownership and terms | [MIT license](LICENSE), [contribution process](CONTRIBUTING.md) and [private reporting channel](SECURITY.md) in place. Maintainers still need to confirm reporting ownership and select a release version. |
+
+The [financial-crime module](controls/financial-crime/README.md) connects shared limits and transaction monitoring to local policy and case ownership.
 
 ## Future coverage
 
