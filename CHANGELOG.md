@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a digital-asset wallet profile and controls for deposit finality and withdrawal retries.
+
 - Added shared infrastructure controls for API gateways and microservices, container releases, platform privileges and network boundaries.
 
 - Added gateway and payment switch profiles with controls for checkout confirmation and multi-participant routing.
