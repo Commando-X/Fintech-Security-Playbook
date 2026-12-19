@@ -33,3 +33,5 @@ Trace one journey from the person giving the instruction to the record that prov
 For a worked example across payment, wallet and support teams, follow [Ada’s payment after a timeout](../guides/payment-timeout.md).
 
 For a processor that never holds a balance, establish which partner is authoritative for settlement. If you cannot see how it handles retries, record the dependency and request evidence. For another product type, browse the [feature index](../README.md) and add product-specific risks to your worksheet.
+
+For the platform behind this flow, review [infrastructure controls](../controls/infrastructure/README.md).

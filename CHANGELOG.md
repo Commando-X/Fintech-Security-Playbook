@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added shared infrastructure controls for API gateways and microservices, container releases, platform privileges and network boundaries.
+
 - Added gateway and payment switch profiles with controls for checkout confirmation and multi-participant routing.
 
 - Added controls for partial refunds, competing refund requests and chargebacks on previously refunded payments.

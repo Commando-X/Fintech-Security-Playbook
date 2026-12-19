@@ -20,6 +20,7 @@ Use this playbook to decide how a financial feature should behave and what evide
 
 | When your product lets someone… | Ask your team… |
 | --- | --- |
+| Deploy or connect payment services | [Who can call, replace or reach the service that moves money?](controls/infrastructure/README.md) |
 | Fund a wallet from a bank deposit | [What proves this money belongs in this wallet?](controls/deposits-withdrawals/DEP-001.md) |
 | Return a customer’s payment | [What if the shop refunds a purchase and the bank also disputes it?](controls/refunds-disputes/README.md) |
 | Close the books | [What if the bank and wallet disagree?](controls/wallets-ledgers/LED-003.md) |
@@ -46,6 +47,6 @@ Use this playbook to decide how a financial feature should behave and what evide
 
 ## Where the draft stands
 
-The banking and payments playbook has 25 draft controls. Try the [offline settlement exercise](guides/payment-timeout.md) or use the [release checklist](ROADMAP.md) to see what still needs independent review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
+The banking and payments playbook has 29 draft controls. Try the [offline settlement exercise](guides/payment-timeout.md) or use the [release checklist](ROADMAP.md) to see what still needs independent review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
 
 To improve a control, start with the [contribution guide](CONTRIBUTING.md). The playbook uses the [MIT license](LICENSE).

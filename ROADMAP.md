@@ -1,6 +1,8 @@
 # Banking and payments roadmap
 
-Start with the [banking and payments profile](profiles/banking-payments.md). It maps each feature to a control and a piece of evidence to request. This edition contains 25 draft controls across ten modules. Merchants, currency conversion, incoming deposits and [refunds and disputes](controls/refunds-disputes/README.md) extend the six core modules.
+Start with the [banking and payments profile](profiles/banking-payments.md). It maps each feature to a control and a piece of evidence to request. This edition contains 29 draft controls across eleven modules. Merchants, currency conversion, incoming deposits and [refunds and disputes](controls/refunds-disputes/README.md) extend the six core modules.
+
+Use the [infrastructure module](controls/infrastructure/README.md) alongside any product profile to review service identity propagation, containers, deployment privileges and allowed network paths.
 
 ## First-release coverage
 
