@@ -12,7 +12,7 @@
 
 Use this playbook to decide how a financial feature should behave and what evidence you need before launch. Everything is readable here without installation.
 
-1. Pick a feature below or use the [banking and payments profile](profiles/banking-payments.md).
+1. Pick a feature below or start with your product: [banking and payments](profiles/banking-payments.md), [payment gateways](profiles/payment-gateways/README.md), or [payment switches](profiles/payment-switches/README.md).
 2. Read its control with the feature owner. Ask them to show the expected result.
 3. Record the evidence and any open decision in the [launch worksheet](guides/launch-readiness.md).
 
@@ -46,6 +46,6 @@ Use this playbook to decide how a financial feature should behave and what evide
 
 ## Where the draft stands
 
-The banking and payments playbook has 23 draft controls. Try the [offline settlement exercise](guides/payment-timeout.md) or use the [release checklist](ROADMAP.md) to see what still needs independent review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
+The banking and payments playbook has 25 draft controls. Try the [offline settlement exercise](guides/payment-timeout.md) or use the [release checklist](ROADMAP.md) to see what still needs independent review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
 
 To improve a control, start with the [contribution guide](CONTRIBUTING.md). The playbook uses the [MIT license](LICENSE).

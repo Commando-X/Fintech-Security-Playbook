@@ -26,6 +26,8 @@ Trace one journey from the person giving the instruction to the record that prov
 | Provider events retry or go missing | [WH-002](../controls/webhooks-integrations/WH-002.md) | Durable receipt, redrive and recovery evidence |
 | Merchant returns all or part of a purchase | [RFD-001](../controls/refunds-disputes/RFD-001.md) | Remaining refundable principal including pending refunds |
 | Bank or provider opens a dispute | [DSP-001](../controls/refunds-disputes/DSP-001.md) | Case deadline, linked refunds and matched provider movements |
+| Gateway confirms a checkout | [TRF-004](../controls/transfers-payments/TRF-004.md) | Paid order linked to the correct merchant and verified provider result |
+| Switch routes through multiple participants | [TRF-005](../controls/transfers-payments/TRF-005.md) | One payment identity and final evidence for each route change |
 | External deposits fund a wallet | [DEP-001](../controls/deposits-withdrawals/DEP-001.md) | Final, uniquely matched settlement and one posting |
 
 For a worked example across payment, wallet and support teams, follow [Ada’s payment after a timeout](../guides/payment-timeout.md).

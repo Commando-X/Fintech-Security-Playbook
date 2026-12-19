@@ -20,6 +20,8 @@
   "TRF-001": "controls/transfers-payments/TRF-001.md",
   "TRF-002": "controls/transfers-payments/TRF-002.md",
   "TRF-003": "controls/transfers-payments/TRF-003.md",
+  "TRF-004": "controls/transfers-payments/TRF-004.md",
+  "TRF-005": "controls/transfers-payments/TRF-005.md",
   "WH-001": "controls/webhooks-integrations/WH-001.md",
   "WH-002": "controls/webhooks-integrations/WH-002.md"
 }

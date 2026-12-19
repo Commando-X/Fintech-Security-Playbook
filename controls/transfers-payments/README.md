@@ -13,3 +13,5 @@ Walk through [a payment with a missing provider reply](../../guides/payment-time
 Follow the money flow into [AZ-001](../authorization/AZ-001.md), [LED-001](../wallets-ledgers/LED-001.md), [WH-001](../webhooks-integrations/WH-001.md).
 
 [TRF-003 · Send only the payment the customer approved](TRF-003.md)
+
+For gateways, verify [which checkout was paid](TRF-004.md). For switches, check [when another route may be used](TRF-005.md).

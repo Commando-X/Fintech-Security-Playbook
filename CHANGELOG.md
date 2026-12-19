@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added gateway and payment switch profiles with controls for checkout confirmation and multi-participant routing.
+
 - Added controls for partial refunds, competing refund requests and chargebacks on previously refunded payments.
 
 - Added eight controls covering sessions, workload credentials, KYC review, recipient approval, wallet holds, settlement reconciliation, webhook recovery and deposit credits.
