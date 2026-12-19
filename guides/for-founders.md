@@ -1,10 +1,11 @@
 # A first review for founders
 
-Start with [Ada’s ₦2,500 payment](payment-timeout.md), then pick a similar customer journey in your product. Ask someone in engineering and someone in operations to walk through what the customer sees when the phone loses signal after Send.
+Ada taps Send, loses signal and taps again. **Did her supplier get paid once or twice?** [Follow her payment](payment-timeout.md).
 
-1. Find the journey in the [banking and payments profile](../profiles/banking-payments.md).
-2. Read the example aloud. For [TRF-001](../controls/transfers-payments/TRF-001.md), the promise is “One instruction pays the supplier once.”
-3. Ask “Who owns that promise?” and “Can you show one debit and one provider payment after a retry?” A screenshot of the receipt answers only what the customer saw.
-4. Put the result in the [launch worksheet](launch-readiness.md). If the team cannot show the provider outcome yet, ask who will obtain it and by when.
+Pick [one feature](../profiles/banking-payments.md) and ask its owner:
 
-Use fictional amounts and account labels when sharing examples. Keep real customer information in the team’s approved systems.
+1. **What does the customer see?** Ada should see the original payment, even while it’s processing.
+2. **Can you show me?** Using fictional data, show one wallet debit and one provider payment after a retry.
+3. **Who follows up?** If the outcome is uncertain, who checks it and when will Ada hear back?
+
+Record the evidence and next step in the [launch worksheet](launch-readiness.md).

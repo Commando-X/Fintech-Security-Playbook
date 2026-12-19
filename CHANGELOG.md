@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Shortened the founder guide, payment walkthrough and customer examples.
+
 - Added customer record access, role delegation, transfer amount and available balance checks, and quoted currency conversion controls.
 
 - Added the Merchants module for business verification, capability approval and merchant API key management.

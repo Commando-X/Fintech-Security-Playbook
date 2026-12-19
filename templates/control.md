@@ -13,11 +13,11 @@
 
 ## Why it matters
 
-Explain what a customer could lose and why the priority fits.
+Name the customer consequence in one plain sentence.
 
 ## Example
 
-Tell one short fictional customer story.
+Use one fictional customer and a concrete outcome. Leave implementation details for the sections below.
 
 ## Where it applies
 

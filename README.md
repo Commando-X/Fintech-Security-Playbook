@@ -1,14 +1,12 @@
 # Fintech Security Playbook
 
-**If a customer taps Send twice, how many times do they pay?** Follow [Ada’s ₦2,500 payment](guides/payment-timeout.md) to see what she sees after a lost reply, who checks whether her supplier was paid and when she can spend the money again.
+**If a customer taps Send twice, how many times do they pay?** Follow [Ada’s ₦2,500 payment](guides/payment-timeout.md) from a lost reply to the final balance.
 
-This playbook helps people who build financial products agree on how money should move, what could go wrong and what evidence would give them confidence to ship. You can read it here without installing anything.
+Use this playbook to decide how a financial feature should behave and what evidence you need before launch. Everything is readable here without installation.
 
-## Try it with one feature
-
-1. **Pick a money flow.** Open the [banking and payments profile](profiles/banking-payments.md). Choose the steps your customer actually takes, such as adding a payout account or sending money.
-2. **Read one control together.** A control is a promise your product needs to keep. Start with its short story, then ask the engineer who owns the feature to show how the product behaves in the acceptance checks.
-3. **Write down what you know.** Copy the [launch worksheet](guides/launch-readiness.md). Give each open question an owner and a next step. An untested promise stays open.
+1. Pick a feature below or use the [banking and payments profile](profiles/banking-payments.md).
+2. Read its control with the feature owner. Ask them to show the expected result.
+3. Record the evidence and any open decision in the [launch worksheet](guides/launch-readiness.md).
 
 ## Find your question
 
@@ -19,7 +17,7 @@ This playbook helps people who build financial products agree on how money shoul
 | Onboard a business or connect its software | [Who can approve the merchant, and what can its API key do?](controls/merchants/README.md) |
 | Look up a customer or download a statement | [Can one customer see another’s private details?](controls/authorization/AZ-002.md) |
 | Invite staff or change a role | [Can someone give themselves more privileges?](controls/authorization/AZ-003.md) |
-| Enter a transfer amount | [What happens with a negative amount or a payment larger than the available balance after fees?](controls/transfers-payments/TRF-002.md) |
+| Enter a transfer amount | [Do we reject negative transfers and check the balance after fees?](controls/transfers-payments/TRF-002.md) |
 | Send money in another currency | [Can the payout exceed the conversion the customer approved?](controls/currency-conversion/FX-001.md) |
 | Spend from a shared account | [Who has permission to move this money?](controls/authorization/README.md) |
 | Start payouts after an identity check | [What counts as a verified customer?](controls/kyc-onboarding/README.md) |
@@ -27,7 +25,7 @@ This playbook helps people who build financial products agree on how money shoul
 | Retry a payment | [Can one instruction settle twice?](controls/transfers-payments/README.md) |
 | Receive a payment update | [Does this confirmation belong to this payment?](controls/webhooks-integrations/README.md) |
 
-**Choosing a priority.** Essential means an applicable feature depends on this protection. Recommended means the protection is a sound default whose omission deserves an explanation. Context-dependent means the product design or exposure determines whether it is needed. An exception needs an owner and a review date.
+**Priorities.** Essential controls protect every applicable feature. Recommended controls are the default. Context-dependent controls apply when the product’s design or risks call for them. Give exceptions a reason, owner and review date.
 
 ## Choose a guide
 
@@ -37,6 +35,6 @@ This playbook helps people who build financial products agree on how money shoul
 
 ## Where the draft stands
 
-Thirteen draft controls are ready to try. Each awaits peer review. The [draft review and roadmap](ROADMAP.md) tracks remaining coverage, including cards, lending and Web3, and the decisions needed before publication. Fraud operations, jurisdiction-specific legal obligations and independent assessments need their own owners alongside this work.
+All 13 controls await peer review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
 
 To improve a control, start with the [contribution guide](CONTRIBUTING.md).

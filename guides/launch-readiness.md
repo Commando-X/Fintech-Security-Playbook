@@ -1,10 +1,12 @@
 # Launch worksheet
 
-Copy this table for one release. Record the feature, revision, review date and person responsible for the release decision. The first row is a fictional example.
+For one release, enter the feature, revision, review date and decision owner. Replace the fictional row below.
 
 | Control and version | Promise and owner | Status and evidence | Outstanding risk and next step | Exception, approver and expiry |
 | --- | --- | --- | --- | --- |
 | TRF-001 v0.1 · supplier payment | One instruction pays once · payments lead | Partially satisfied · fictional local retry check recorded one debit | External outcome after timeout unknown · payments lead to check mock settlement before launch | None approved |
 | … | … | … | … | … |
 
-For each applicable essential control, identify an owner, inspect evidence, and record unresolved acceptance checks. For an exception, include the rationale, compensating measure, named decision maker and next review date. Record the human release decision and date below the table. Keep restricted evidence in access-controlled storage.
+Use one row per applicable essential control. For each exception, record why, what reduces the risk, who approved it and when to review it. Link to restricted evidence in approved storage.
+
+**Release decision, owner and date:** …
