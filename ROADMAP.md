@@ -1,6 +1,6 @@
 # Banking and payments roadmap
 
-Start with the [banking and payments profile](profiles/banking-payments.md). It maps each feature to a control and a piece of evidence to request. This edition contains 29 draft controls across eleven modules. Merchants, currency conversion, incoming deposits and [refunds and disputes](controls/refunds-disputes/README.md) extend the six core modules.
+Start with the [banking and payments profile](profiles/banking-payments.md). It maps each feature to a control and a piece of evidence to request. This edition contains 31 draft controls across twelve modules. Merchants, currency conversion, incoming deposits and [refunds and disputes](controls/refunds-disputes/README.md) extend the six core modules.
 
 Use the [infrastructure module](controls/infrastructure/README.md) alongside any product profile to review service identity propagation, containers, deployment privileges and allowed network paths.
 
@@ -29,4 +29,4 @@ Use the [infrastructure module](controls/infrastructure/README.md) alongside any
 
 ## Future coverage
 
-Add product-specific controls and profiles as reviewers become available. Candidates include remittance, cards, lending and digital assets. Provider-specific finality, regional verification rules and operational escalation times belong to the teams adopting the playbook.
+Add product-specific controls and profiles as reviewers become available. Candidates include remittance, cards and lending. The [digital-asset wallet profile](profiles/digital-asset-wallets/README.md) starts with deposit finality and withdrawal retries. Custody governance, contract privileges, bridges and price feeds remain open. Provider-specific finality, regional verification rules and operational escalation times belong to the teams adopting the playbook.
