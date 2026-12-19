@@ -1,4 +1,4 @@
-# Banking and payments MVP
+# Banking and payments roadmap
 
 Start with the [banking and payments profile](profiles/banking-payments.md). It maps each feature to a control and a piece of evidence to request. This edition contains 21 draft controls across nine modules. Merchants, currency conversion and incoming deposits extend the six core modules.
 
@@ -25,6 +25,6 @@ Start with the [banking and payments profile](profiles/banking-payments.md). It 
 | Confirm two independent coding-agent reviews | Use the [practice assignment](examples/product-brief.md). Give reviewers the same inputs and compare observed results, citations and limitations. The [recorded run](examples/agent-review-results.md) covers Codex. The second completed report is outstanding. |
 | Release ownership and terms | [MIT license](LICENSE), [contribution process](CONTRIBUTING.md) and [private reporting channel](SECURITY.md) in place. Maintainers still need to confirm reporting ownership and select a release version. |
 
-## After the banking MVP
+## Future coverage
 
 Add product-specific controls and profiles as reviewers become available. Candidates include remittance, cards, lending and digital assets. Provider-specific finality, regional verification rules and operational escalation times belong to the teams adopting the playbook.

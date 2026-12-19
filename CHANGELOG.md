@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Added eight controls covering sessions, workload credentials, KYC review, recipient approval, wallet holds, settlement reconciliation, webhook recovery and deposit credits.
-- Added the offline settlement exercise, an MVP release checklist, the MIT license and private vulnerability reporting.
+- Added the offline settlement exercise, a release checklist, the MIT license and private vulnerability reporting.
 
 - Shortened the founder guide, payment walkthrough and customer examples.
 
