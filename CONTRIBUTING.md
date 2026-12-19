@@ -4,7 +4,7 @@ Pick one customer outcome. Check the [catalog](catalog.yaml) for an existing con
 
 Explain the priority in business terms. Use fictional examples, cite the original technical source and name the behavior each test should observe. Update the module overview, related controls, product profile and [change history](CHANGELOG.md) where appropriate. Keep IDs stable when revising text and increment the control version for a material change.
 
-From the root, run both checks used by CI.
+Run the CI checks from the repository root. On Windows, use `py -3` in place of `python3` if you use the Python launcher.
 
 ```sh
 python3 scripts/validate-catalog.py

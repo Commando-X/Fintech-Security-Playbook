@@ -78,7 +78,7 @@ def unique_keys(pairs):
 
 
 def metadata(path):
-    lines = path.read_text().splitlines()
+    lines = path.read_text(encoding="utf-8").splitlines()
     if not lines or lines[0] != "---":
         raise ValueError("missing front matter")
     end = lines.index("---", 1)
@@ -115,7 +115,7 @@ def validate():
         except ValueError as exc:
             errors.append(f"{path.relative_to(ROOT)}: {exc}")
     try:
-        catalog = json.loads((ROOT / "catalog.yaml").read_text(), object_pairs_hook=unique_keys)
+        catalog = json.loads((ROOT / "catalog.yaml").read_text(encoding="utf-8"), object_pairs_hook=unique_keys)
         if catalog != expected or not expected:
             errors.append("catalog.yaml must map every control ID to its current path")
     except (OSError, ValueError) as exc:
@@ -124,7 +124,7 @@ def validate():
     for path in ROOT.rglob("*.md"):
         if any(part.startswith(".") for part in path.relative_to(ROOT).parts):
             continue
-        for target in re.findall(r"\]\(([^)\s]+)\)", path.read_text()):
+        for target in re.findall(r"\]\(([^)\s]+)\)", path.read_text(encoding="utf-8")):
             url = urlsplit(target)
             if url.scheme or url.netloc or not url.path:
                 continue

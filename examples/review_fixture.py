@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-POLICY = json.loads(Path(__file__).with_name("payout-policy.json").read_text())
+POLICY = json.loads(Path(__file__).with_name("payout-policy.json").read_text(encoding="utf-8"))
 
 
 def accept(actor, tenant, account, tier, reference, intent, records, grants):
