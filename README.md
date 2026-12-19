@@ -16,6 +16,14 @@ Use this playbook to decide how a financial feature should behave and what evide
 2. Read its control with the feature owner. Ask them to show the expected result.
 3. Record the evidence and any open decision in the [launch worksheet](guides/launch-readiness.md).
 
+## Use with an AI coding agent
+
+Open your project in your coding agent and give it read access to a local copy of this playbook. Replace the paths and feature in this prompt:
+
+> Read `<playbook>/AGENTS.md` and use `<playbook>/catalog.yaml` to select controls for supplier payouts in `<project>`. Can a retry pay the supplier twice? For each relevant control, cite the file and function, list any tests you ran, and mark what you couldn’t verify. Use only local fixtures. Report findings and suggested fixes before editing files.
+
+To try it first with fictional data, follow the [agent practice guide](guides/for-ai-agents.md) and compare your result with the [sample report](examples/review.md).
+
 ## Find your question
 
 | When your product lets someone… | Ask your team… |
@@ -43,7 +51,7 @@ Use this playbook to decide how a financial feature should behave and what evide
 
 - [Founders and product teams](guides/for-founders.md) can turn a customer story into launch questions.
 - [Engineers and QA](guides/for-engineers.md) can turn a requirement into a test and collect evidence.
-- [Coding agents](AGENTS.md) can select controls, trace local code and write an evidence-based review. The [sample review](examples/review.md) shows how to report gaps.
+- [Coding agents](AGENTS.md) share review instructions and a reporting format.
 
 ## Where the draft stands
 
