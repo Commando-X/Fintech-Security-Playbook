@@ -9,3 +9,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 scripts/validate-catalog.py
       - run: python3 scripts/check-review-example.py
+      - run: python3 examples/payment_timeout.py

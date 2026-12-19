@@ -20,6 +20,8 @@ Use this playbook to decide how a financial feature should behave and what evide
 
 | When your product lets someone… | Ask your team… |
 | --- | --- |
+| Fund a wallet from a bank deposit | [What proves this money belongs in this wallet?](controls/deposits-withdrawals/DEP-001.md) |
+| Close the books | [What if the bank and wallet disagree?](controls/wallets-ledgers/LED-003.md) |
 | Change a payout destination | [How do we confirm who is making the change?](controls/authentication/README.md) |
 | Recover access after losing a phone | [Can support restore access without redirecting payouts?](controls/authentication/ATH-002.md) |
 | Onboard a business or connect its software | [Who can approve the merchant, and what can its API key do?](controls/merchants/README.md) |
@@ -43,6 +45,6 @@ Use this playbook to decide how a financial feature should behave and what evide
 
 ## Where the draft stands
 
-All 13 controls await peer review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
+The banking and payments MVP has 21 draft controls. Try the [offline settlement exercise](guides/payment-timeout.md) or use the [release checklist](ROADMAP.md) to see what still needs independent review. The [roadmap](ROADMAP.md) tracks coverage and release decisions. Fraud operations, local legal obligations and independent assessments need their own owners.
 
-To improve a control, start with the [contribution guide](CONTRIBUTING.md).
+To improve a control, start with the [contribution guide](CONTRIBUTING.md). The playbook uses the [MIT license](LICENSE).

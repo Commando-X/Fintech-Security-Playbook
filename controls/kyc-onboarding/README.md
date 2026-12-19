@@ -9,3 +9,5 @@ Know your customer (KYC) includes checking identity. A tier groups the actions y
 Start with [KYC-001 · Use the verified customer tier when enabling payouts](KYC-001.md).
 
 Follow the money flow into [WH-001](../webhooks-integrations/WH-001.md), [AZ-001](../authorization/AZ-001.md).
+
+[KYC-002 · Resolve identity conflicts before raising a customer’s limits](KYC-002.md)

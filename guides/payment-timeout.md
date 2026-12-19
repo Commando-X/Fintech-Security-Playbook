@@ -16,7 +16,15 @@ Ada has ₦4,000. She sends her supplier ₦2,500 with no fee. The payment provi
 
 ## What to show before launch
 
-Use a fictional wallet and a local stand-in for the provider. Check permission and save the approved instruction and hold before dispatch. While the hold is active, the wallet still has ₦4,000 on its books.
+Run the worked example from the playbook root with Python 3. It simulates a lost provider reply, reopens a temporary wallet and checks four outcomes against fictional settlement records.
+
+```sh
+python3 examples/payment_timeout.py
+```
+
+The example models one pre-authorized instruction and final provider evidence. Dispatch, provider authentication, accounting entries and the operations queue still need verification in your application.
+
+For a product review, use a fictional wallet and a local stand-in for the provider. Check permission and save the approved instruction and hold before dispatch. While the hold is active, the wallet still has ₦4,000 on its books.
 
 - **Paid.** Have the provider record settlement and drop its reply. Retry the instruction, restart the worker and repeat the confirmation. Expect one provider payment, one debit and no remaining hold.
 - **Failed.** In a fresh run, confirm final failure. Expect zero debits, no hold and ₦4,000 available.

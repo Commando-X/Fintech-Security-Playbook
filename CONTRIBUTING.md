@@ -9,10 +9,13 @@ From the root, run both checks used by CI.
 ```sh
 python3 scripts/validate-catalog.py
 python3 scripts/check-review-example.py
+python3 examples/payment_timeout.py
 ```
 
 Keep the template headings and include observable acceptance checks. The example check expects the fictional service to exhibit the documented eligibility gap. Update the worked report and expectations together when the exercise changes.
 
 Ask a peer with relevant domain experience to review a new or materially changed control. When marking a control reviewed, put each of `Reviewer: <name>`, `Reviewed on: YYYY-MM-DD` and `Review record: <decision reference>` on its own line under Maintenance. Use a traceable review decision, such as the accepted review on a pull request. Money movement and custody changes need a reviewer familiar with settlement or custody respectively.
+
+Have a lesson from a payment failure? Describe the customer outcome, the trust decision and one check that would have caught it. Use fictional names, references and amounts.
 
 Keep customer records, private incident evidence and secrets out of contributions. See [security reporting](SECURITY.md) for sensitive findings.

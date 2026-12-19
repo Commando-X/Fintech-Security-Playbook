@@ -11,3 +11,5 @@ For the first instruction, check [TRF-002 · Validate the amount, currency and a
 Walk through [a payment with a missing provider reply](../../guides/payment-timeout.md) from the customer inquiry to the final balance.
 
 Follow the money flow into [AZ-001](../authorization/AZ-001.md), [LED-001](../wallets-ledgers/LED-001.md), [WH-001](../webhooks-integrations/WH-001.md).
+
+[TRF-003 · Send only the payment the customer approved](TRF-003.md)

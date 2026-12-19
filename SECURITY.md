@@ -1,5 +1,5 @@
 # Reporting a sensitive issue
 
-For a problem in a financial product, use that product owner’s published private security channel. Keep account identifiers, credentials, customer data and payment records out of public issues.
+For a sensitive issue in this playbook, [send a private report to the repository maintainers](https://github.com/Commando-X/Fintech-Security-Playbook/security/advisories/new). Include the control ID, affected version and a redacted description of the impact.
 
-For a sensitive problem in this playbook, request a private contact directly from the repository maintainer before sharing details. A monitored private reporting address is pending maintainer confirmation before publication. Ordinary documentation corrections can follow the [contribution guide](CONTRIBUTING.md).
+For an issue in a financial product, use that product owner’s private security channel. Keep customer records, payment details and credentials out of playbook reports. Ordinary documentation corrections can follow the [contribution guide](CONTRIBUTING.md).

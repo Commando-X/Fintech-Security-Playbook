@@ -1,29 +1,30 @@
-# Draft review and release work
+# Banking and payments MVP
 
-The playbook has thirteen draft controls across eight modules, including [Merchants](controls/merchants/README.md). The [banking and payments profile](profiles/banking-payments.md) maps financial features to their first review questions.
+Start with the [banking and payments profile](profiles/banking-payments.md). It maps each feature to a control and a piece of evidence to request. This edition contains 21 draft controls across nine modules. Merchants, currency conversion and incoming deposits extend the six core modules.
 
-| Draft issue | Decision for this edition | Evidence needed to close it |
-| --- | --- | --- |
-| A module can have several controls and still leave important customer journeys uncovered. | Track remaining behaviors below. Split controls where owners or tests differ. | A reviewer maps each Phase 1 topic below to reviewed, testable requirements or an explicitly deferred item. |
-| A missing provider integration in a checkout could be mistaken for a failed control. | Use five distinct statuses and a sample report tied to local files. | Two different agents independently review the fixture and a human checks their evidence and limitations. |
-| Founders need to explain what a control protects before using it in a launch decision. | Start with a customer question and a filled worksheet row. | A founder picks a relevant control, explains its consequence and identifies the next decision without coaching. |
-| Release and private disclosure responsibilities still need named owners. | Keep controls in draft pending peer review. | Maintainers confirm the license, private reporting channel, reviewers, review dates and a release tag. |
+## First-release coverage
 
-## Phase 1 coverage still to write or expand
-
-| Module | Remaining work |
+| Decision | Where to review it |
 | --- | --- |
-| Authentication | Login, MFA policy, session lifecycle beyond payout-account recovery, device and credential changes, service identities |
-| Authorization | Broader transaction approval, emergency access and access recertification |
-| KYC and onboarding | Duplicate identity decisions, manual review workflow, full tier and limits matrix |
-| Wallets and ledgers | Holds and releases, pending balances, fee and rounding rules, reconciliation and audit history |
-| Transfers and payments | Fee disclosure across payment types, recipient confirmation and full transaction lifecycle |
-| Webhooks and integrations | Provider-specific contract reviews, freshness windows, retry exhaustion and reconciliation ownership |
+| Who signed in, and can a retired device or worker credential still act? | [Authentication](controls/authentication/README.md) covers login, factors, sessions, device and credential changes, recovery and workload identity. |
+| Who may see records, grant permissions or approve this instruction? | [Authorization](controls/authorization/README.md) covers ownership, tenants and privileged grants. [Recipient approval](controls/transfers-payments/TRF-003.md) covers the terms of the payment. |
+| Can this customer move money at this tier? | [Identity and onboarding](controls/kyc-onboarding/README.md) covers trusted results, ambiguous identity matches, manual review and tier policies. |
+| What is available to spend, and does the bank agree? | [Wallets and ledgers](controls/wallets-ledgers/README.md) covers atomic postings, exact units, pending funds, corrections, history and reconciliation. |
+| Can the approved payment settle twice or for the wrong amount? | [Transfers](controls/transfers-payments/README.md) covers recipients, fees, limits, concurrency, retries, cancellation and uncertain outcomes. |
+| Can a missed or repeated provider message change a balance incorrectly? | [Integrations](controls/webhooks-integrations/README.md) covers verification, freshness, ordering, duplicate effects, retry exhaustion and recovery. |
 
-Next, peer-review the transfer and ledger controls together. Use the [payment timeout walkthrough](guides/payment-timeout.md) to check authorization, the hold, provider evidence, escalation and settlement with a founder and payments operator. Record unclear requirements as edits and retain test evidence separately from customer data.
+## Release checklist
 
-Merchant coverage starts with business verification and secret API keys. Follow-up topics include staff invitations and offboarding, settlement-account ownership changes, and disputes and refunds.
+| Criterion | Evidence or outstanding work |
+| --- | --- |
+| Browse without installing software | README, profile and controls are plain Markdown. Python 3 is optional for the worked exercises. |
+| Exercises and catalog checks pass | [CI history](https://github.com/Commando-X/Fintech-Security-Playbook/actions/workflows/validate.yml) and [local commands](CONTRIBUTING.md). |
+| Review output distinguishes demonstrated, partial, missing and unknown controls | The [sample report](examples/review.md) cites the fictional model and its actual observations. |
+| Confirm the money flow and all six core modules with domain reviewers | Open. Start with [Ada’s payment](guides/payment-timeout.md). Each reviewer checks requirements, privacy and acceptance criteria, then records the decision against the control version. |
+| Confirm founder usability | Open. Give a founder the timeout story. Ask what Ada can spend, who can release the hold and what evidence would change the decision. Record confusing wording. |
+| Confirm two independent coding-agent reviews | Use the [practice assignment](examples/product-brief.md). Give reviewers the same inputs and compare observed results, citations and limitations. The [recorded run](examples/agent-review-results.md) covers Codex. The second completed report is outstanding. |
+| Release ownership and terms | [MIT license](LICENSE), [contribution process](CONTRIBUTING.md) and [private reporting channel](SECURITY.md) in place. Maintainers still need to confirm reporting ownership and select a release version. |
 
-Quoted currency conversion now has a first control. Variable-rate execution, treasury exposure and reconciliation operations need further coverage.
+## After the banking MVP
 
-Later phases cover additional products, regional guidance with qualified reviewers, and optional integrations after compatibility testing.
+Add product-specific controls and profiles as reviewers become available. Candidates include remittance, cards, lending and digital assets. Provider-specific finality, regional verification rules and operational escalation times belong to the teams adopting the playbook.

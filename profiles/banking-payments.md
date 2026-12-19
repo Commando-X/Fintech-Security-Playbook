@@ -17,6 +17,14 @@ Trace one journey from the person giving the instruction to the record that prov
 | Service posts both sides of an internal transfer | [LED-001](../controls/wallets-ledgers/LED-001.md) | Matching entries that commit together |
 | Client or worker can retry a payment | [TRF-001](../controls/transfers-payments/TRF-001.md) | One settlement across retries |
 | Provider pushes payment status | [WH-001](../controls/webhooks-integrations/WH-001.md) | Verified, matching event and resulting posting |
+| Customer signs in or changes a trusted device | [ATH-003](../controls/authentication/ATH-003.md) | Session, factor and revocation outcomes |
+| Payment workers call internal services | [ATH-004](../controls/authentication/ATH-004.md) | Scoped workload identity and rotation record |
+| Identity matches conflict or a reviewer changes a tier | [KYC-002](../controls/kyc-onboarding/KYC-002.md) | Tier policy, case and decision history |
+| Customer confirms a recipient or schedules a payment | [TRF-003](../controls/transfers-payments/TRF-003.md) | Approved recipient, fee and terms at dispatch |
+| A payout reserves wallet funds | [LED-002](../controls/wallets-ledgers/LED-002.md) | Posted and available balances for each final outcome |
+| A provider issues settlement reports | [LED-003](../controls/wallets-ledgers/LED-003.md) | Two-way matching and owned exceptions |
+| Provider events retry or go missing | [WH-002](../controls/webhooks-integrations/WH-002.md) | Durable receipt, redrive and recovery evidence |
+| External deposits fund a wallet | [DEP-001](../controls/deposits-withdrawals/DEP-001.md) | Final, uniquely matched settlement and one posting |
 
 For a worked example across payment, wallet and support teams, follow [Ada’s payment after a timeout](../guides/payment-timeout.md).
 
